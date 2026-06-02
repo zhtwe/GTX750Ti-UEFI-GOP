@@ -27,7 +27,7 @@
 
 ## 仓库文件说明
 
-### GM107_original.rom
+### GM107.rom
 
 GPU-Z 导出的原始 BIOS。
 
